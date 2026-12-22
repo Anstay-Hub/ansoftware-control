@@ -1,6 +1,6 @@
 # ansoftware-control
 
-Repositorio PUBLICO de control remoto de las extensiones de taller (Ansoftware). **Solo datos de configuracion: nunca codigo, contrasenas ni datos de clientes.**
+Repositorio PUBLICO de control remoto y actualizaciones de la app de taller (Ansoftware). **Nunca contrasenas ni datos de clientes.** La carpeta `app/` lleva la ultima version de la app: los ordenadores la descargan solos cada 30 minutos y comprueban su huella (`version.json`).
 
 Cada extension lee cada ~8 minutos `global.json` y `talleres/<codigo>.json` (el codigo de soporte aparece en el panel). Lo del taller sobrescribe lo global.
 
