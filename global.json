@@ -4,6 +4,6 @@
   "mensaje": "",
   "ejecutar_ahora": 0,
   "recargar": 0,
-  "latido_url": "",
+  "latido_url": "https://cycwmnwskwidzwowyoeo.supabase.co/functions/v1/latido",
   "nota": "Configuracion para TODOS los talleres. Un archivo talleres/<codigo>.json la sobrescribe solo para ese taller. Solo datos, nunca codigo ni secretos."
 }
